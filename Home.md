@@ -1,4 +1,4 @@
-Welcome to the wbrown-bash wiki!
+Welcome to the wbrown's Server Admin wiki!
 
 ## Basic
 * [First Server Check](https://github.com/wgoff194/wbrown-scripts/wiki/Basic:-Check-Server)
