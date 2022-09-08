@@ -1,4 +1,4 @@
-Welcome to the wbrown's Server Admin wiki!
+Welcome to Wgoff194's Server Admin Wiki!
 
 ## Basic
 * [First Server Check](https://github.com/wgoff194/wbrown-scripts/wiki/Basic:-Check-Server)
