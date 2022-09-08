@@ -12,7 +12,7 @@
 ![Wonka Stop, Don't, Come back.](https://i.imgur.com/tRoCumG.gif)
   * Jurassic Park
     * All By Myself  
-![All By Myself](https://web.archive.org/web/20201112024849im_/https://i.imgur.com/RdMX1DM.gif)
+![All By Myself](https://i.imgur.com/RdMX1DM.gif)
     * You Bet Jurrasican  
 ![You Bet Jurrasican](https://i.imgur.com/m1AuaVr.jpg)
   * Shaun of the Dead 
@@ -27,7 +27,7 @@
 ![Wink](https://i.imgur.com/xwshae5.gif)
   * IT Crowd 
     * Ok, ok ... Go  
-![Ok, ok ... Go](https://web.archive.org/web/20210517044116im_/https://i.imgur.com/fz5FdFv.gif)
+![Ok, ok ... Go](https://i.imgur.com/fz5FdFv.gif)
   * Parks & Rec 
     * Proud of you  
 ![Proud of you](https://i.imgur.com/WUvZPtU.gif)
