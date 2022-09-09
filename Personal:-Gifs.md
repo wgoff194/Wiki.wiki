@@ -12,7 +12,7 @@
 ![Wonka Stop, Don't, Come back.](https://i.imgur.com/tRoCumG.gif)
   * Jurassic Park
     * All By Myself  
-![All By Myself](https://i.imgur.com/RdMX1DM.gif)
+![All By Myself](https://github.com/wgoff194/Gifs-Memes/blob/main/Jurrasic1.gif)
     * You Bet Jurrasican  
 ![You Bet Jurrasican](https://i.imgur.com/m1AuaVr.jpg)
   * Shaun of the Dead 
@@ -27,7 +27,7 @@
 ![Wink](https://i.imgur.com/xwshae5.gif)
   * IT Crowd 
     * Ok, ok ... Go  
-![Ok, ok ... Go](https://i.imgur.com/fz5FdFv.gif)
+![Ok, ok ... Go](https://github.com/wgoff194/Gifs-Memes/blob/main/It-okgo.gif)
   * Parks & Rec 
     * Proud of you  
 ![Proud of you](https://i.imgur.com/WUvZPtU.gif)
@@ -46,7 +46,7 @@
     * Honest or Nice  
 ![Honest or Nice](https://i.imgur.com/pohgzVe.gif)
     * You're sorry  
-![You're sorry](https://i.imgur.com/D3ljYlh.gif)
+![You're sorry](https://github.com/wgoff194/Gifs-Memes/blob/main/sv-sorry.gif)
   * Sponge Bob 
     * Hold on  
 ![Hold on](https://i.imgur.com/fs6GWaW.gif)
